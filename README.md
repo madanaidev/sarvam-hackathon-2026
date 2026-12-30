@@ -33,9 +33,9 @@ Millions of students across India understand concepts far better in their mother
 
 ## Demo Video & Walkthrough
 
-> **[Watch / Download Demo Video (`public/demo.mp4`)](public/demo.mp4)**
+> **[▶ Watch / Download Demo Video (`public/demo.mp4`)](https://github.com/madanaidev/sarvam-hackathon-2026/raw/main/public/demo.mp4)**
 
-<video src="https://github.com/madanaidev/sarvam-hackathon-2026/raw/main/public/demo.mp4" controls width="100%"></video>
+[![Watch K-Setu AI Demo Video](public/sarvam-hackathon.jpg)](https://github.com/madanaidev/sarvam-hackathon-2026/raw/main/public/demo.mp4)
 
 1. Open the app — hear the **Welcome Voice Guide** (`Angel → Madan → Angel`) introducing K-Setu AI for the Sarvam Year-End Hackathon.
 2. Select **Class 8**, **Hindi**, **Explain**, and **Angel (Female)**.
