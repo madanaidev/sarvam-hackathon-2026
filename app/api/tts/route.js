@@ -1,5 +1,7 @@
 import { LANGUAGE_CODE_MAP, VOICE_SPEAKER_MAP } from '../../../lib/languages';
 
+export const runtime = 'edge';
+
 const MAX_TTS_CHARS = 1000;
 
 export async function POST(req) {
