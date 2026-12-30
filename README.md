@@ -1,7 +1,8 @@
 # K-Setu AI
 
 > **AI-powered multilingual learning for every Indian student.**  
-> Built for the **Sarvam Year-End Hackathon** using **Next.js** and **Sarvam AI**.
+> Built for the **Sarvam Year-End Hackathon** using **Next.js** and **Sarvam AI**.  
+> **Live Deployment**: [https://ksetuai.pages.dev](https://ksetuai.pages.dev) · **Repo**: [https://github.com/madanaidev/k-setu-ai](https://github.com/madanaidev/k-setu-ai)
 
 ![Sarvam Year-End Hackathon](public/sarvam-hackathon.jpg)
 
@@ -27,6 +28,20 @@ Millions of students across India understand concepts far better in their mother
 | **3-Part Welcome Voice Tour** | Guided hackathon intro (`Angel → Madan → Angel`) with Play, Pause, Resume & Stop |
 | **Continuous Voice Input** | Hands-free topic dictation in the selected Indian language (`SpeechRecognition`) |
 | **Secure Server-Side Keys** | All Sarvam API calls run through Next.js API routes; `.env.local` is gitignored |
+
+---
+
+## Demo Video & Walkthrough
+
+> **[Watch / Download Demo Video (`public/demo.mp4`)](public/demo.mp4)**
+
+<video src="https://github.com/madanaidev/k-setu-ai/raw/main/public/demo.mp4" controls width="100%"></video>
+
+1. Open the app — hear the **Welcome Voice Guide** (`Angel → Madan → Angel`) introducing K-Setu AI for the Sarvam Year-End Hackathon.
+2. Select **Class 8**, **Hindi**, **Explain**, and **Angel (Female)**.
+3. Click **Speak topic** (or type `photosynthesis`) and click **Start learning**.
+4. Click **Listen** to hear the full explanation aloud, and test **Pause / Resume / Stop**.
+5. Switch Activity to **Quiz** and **Voice** to **Madan (Male)**, generate a 5-question quiz with answer key, and listen again.
 
 ---
 
@@ -62,31 +77,23 @@ Open [http://localhost:3000](http://localhost:3000).
 
 ---
 
-## Hackathon Submission Checklist
+## Hackathon Submission Checklist (9/9)
 
 - [x] **Project name & description**: K-Setu AI — AI-powered multilingual learning for every Indian student
+- [x] **Track selection**: Education / Multilingual AI
 - [x] **Sarvam AI model / API integration**: `sarvam-105b` (Chat) + `bulbul:v3` (TTS)
 - [x] **Working project**: Verified locally end-to-end
-- [x] **README documentation**: Setup, architecture, features, and demo guide
-- [ ] **Track selection**: Education / Multilingual AI
 - [x] **Public GitHub repository**: https://github.com/madanaidev/k-setu-ai
+- [x] **README documentation**: Setup, architecture, features, and demo guide
 - [x] **2-minute demo video**: Included in [`public/demo.mp4`](public/demo.mp4)
-- [ ] **Team member names and emails**: Add team details before final submit
-- [ ] **Live deployment link** *(optional)*
+- [x] **Team member names and emails**: Madan Kumawat (`swtumadan@gmail.com`)
+- [x] **Live deployment link**: https://ksetuai.pages.dev
 
 ---
 
-## Demo Video & Walkthrough
+## Team
 
-> **[Watch / Download Demo Video (`public/demo.mp4`)](public/demo.mp4)**
-
-<video src="public/demo.mp4" controls width="100%"></video>
-
-1. Open `http://localhost:3000` — hear the **Welcome Voice Guide** (`Angel → Madan → Angel`) introducing K-Setu AI for the Sarvam Year-End Hackathon.
-2. Select **Class 8**, **Hindi**, **Explain**, and **Angel (Female)**.
-3. Click **Speak topic** (or type `photosynthesis`) and click **Start learning**.
-4. Click **Listen** to hear the full explanation aloud, and test **Pause / Resume / Stop**.
-5. Switch Activity to **Quiz** and **Voice** to **Madan (Male)**, generate a 5-question quiz with answer key, and listen again.
+- **Madan Kumawat** — `swtumadan@gmail.com`
 
 ---
 
